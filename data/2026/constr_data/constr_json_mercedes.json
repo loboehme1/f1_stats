@@ -10,9 +10,9 @@
   },
   "standings": {
     "position": "1",
-    "points": "666",
-    "wins": "12",
-    "podiums": 24,
+    "points": "709",
+    "wins": "13",
+    "podiums": 26,
     "dnf_count": 4,
     "disq_count": 0
   },
@@ -22,7 +22,7 @@
       "name": "Kimi Antonelli",
       "number": "12",
       "standings": {
-        "podiums": 0
+        "podiums": 1
       }
     },
     {
@@ -30,7 +30,7 @@
       "name": "George Russell",
       "number": "63",
       "standings": {
-        "podiums": 0
+        "podiums": 1
       }
     }
   ],
@@ -160,6 +160,12 @@
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
       "points": 14
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 43
     }
   ]
 }

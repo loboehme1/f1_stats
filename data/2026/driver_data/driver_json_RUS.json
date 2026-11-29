@@ -14,7 +14,7 @@
     "secondary": "#B6BABD"
   },
   "standings": {
-    "podiums": 8,
+    "podiums": 9,
     "dnf_count": 3,
     "disq_count": 0
   },
@@ -206,6 +206,15 @@
       "points": 2,
       "endPos": 9,
       "startPos": 2,
+      "status": "Finished"
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 18,
+      "endPos": 2,
+      "startPos": 1,
       "status": "Finished"
     }
   ]

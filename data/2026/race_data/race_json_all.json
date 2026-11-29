@@ -102,6 +102,23 @@
     "sprint": false
   },
   {
+    "circuit_id": "losail",
+    "round": "22",
+    "race_name": "Qatar Grand Prix",
+    "circuit_name": "Lusail International Circuit",
+    "laps": "57",
+    "country": "Qatar",
+    "city": "Lusail",
+    "date": "2026-11-29",
+    "time": "16:00:00Z",
+    "fastest_lap": {
+      "driver_id": "ANT",
+      "rank": "1",
+      "time": "1:25.407"
+    },
+    "sprint": false
+  },
+  {
     "circuit_id": "madring",
     "round": "14",
     "race_name": "Spanish Grand Prix",

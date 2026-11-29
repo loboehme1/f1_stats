@@ -15,7 +15,7 @@
   },
   "standings": {
     "podiums": 0,
-    "dnf_count": 13,
+    "dnf_count": 14,
     "disq_count": 0
   },
   "results": [
@@ -207,6 +207,15 @@
       "endPos": 17,
       "startPos": 21,
       "status": "Finished"
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 0,
+      "endPos": 21,
+      "startPos": 20,
+      "status": "Retired"
     }
   ]
 }

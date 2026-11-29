@@ -207,6 +207,15 @@
       "endPos": 11,
       "startPos": 12,
       "status": "Finished"
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 0,
+      "endPos": 12,
+      "startPos": 15,
+      "status": "Finished"
     }
   ]
 }

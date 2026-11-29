@@ -19,17 +19,17 @@
     },
     "drivers": [
       {
-        "driver_id": "GAS",
-        "name": "Pierre Gasly",
-        "number": "10",
+        "driver_id": "COL",
+        "name": "Franco Colapinto",
+        "number": "43",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "COL",
-        "name": "Franco Colapinto",
-        "number": "43",
+        "driver_id": "GAS",
+        "name": "Pierre Gasly",
+        "number": "10",
         "standings": {
           "podiums": 0
         }
@@ -51,22 +51,22 @@
       "points": "7",
       "wins": "0",
       "podiums": 0,
-      "dnf_count": 21,
+      "dnf_count": 23,
       "disq_count": 0
     },
     "drivers": [
       {
-        "driver_id": "STR",
-        "name": "Lance Stroll",
-        "number": "18",
+        "driver_id": "ALO",
+        "name": "Fernando Alonso",
+        "number": "14",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "ALO",
-        "name": "Fernando Alonso",
-        "number": "14",
+        "driver_id": "STR",
+        "name": "Lance Stroll",
+        "number": "18",
         "standings": {
           "podiums": 0
         }
@@ -85,7 +85,7 @@
     },
     "standings": {
       "position": "8",
-      "points": "28",
+      "points": "29",
       "wins": "0",
       "podiums": 0,
       "dnf_count": 6,
@@ -93,17 +93,17 @@
     },
     "drivers": [
       {
-        "driver_id": "HUL",
-        "name": "Nico Hülkenberg",
-        "number": "27",
+        "driver_id": "BOR",
+        "name": "Gabriel Bortoleto",
+        "number": "5",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "BOR",
-        "name": "Gabriel Bortoleto",
-        "number": "5",
+        "driver_id": "HUL",
+        "name": "Nico Hülkenberg",
+        "number": "27",
         "standings": {
           "podiums": 0
         }
@@ -130,17 +130,17 @@
     },
     "drivers": [
       {
-        "driver_id": "BOT",
-        "name": "Valtteri Bottas",
-        "number": "77",
+        "driver_id": "PER",
+        "name": "Sergio Pérez",
+        "number": "11",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "PER",
-        "name": "Sergio Pérez",
-        "number": "11",
+        "driver_id": "BOT",
+        "name": "Valtteri Bottas",
+        "number": "77",
         "standings": {
           "podiums": 0
         }
@@ -159,7 +159,7 @@
     },
     "standings": {
       "position": "2",
-      "points": "517",
+      "points": "531",
       "wins": "2",
       "podiums": 13,
       "dnf_count": 4,
@@ -233,27 +233,27 @@
     },
     "standings": {
       "position": "4",
-      "points": "431",
+      "points": "456",
       "wins": "3",
-      "podiums": 10,
+      "podiums": 11,
       "dnf_count": 7,
       "disq_count": 0
     },
     "drivers": [
+      {
+        "driver_id": "PIA",
+        "name": "Oscar Piastri",
+        "number": "81",
+        "standings": {
+          "podiums": 2
+        }
+      },
       {
         "driver_id": "NOR",
         "name": "Lando Norris",
         "number": "1",
         "standings": {
           "podiums": 2
-        }
-      },
-      {
-        "driver_id": "PIA",
-        "name": "Oscar Piastri",
-        "number": "81",
-        "standings": {
-          "podiums": 1
         }
       }
     ]
@@ -270,9 +270,9 @@
     },
     "standings": {
       "position": "1",
-      "points": "666",
-      "wins": "12",
-      "podiums": 24,
+      "points": "709",
+      "wins": "13",
+      "podiums": 26,
       "dnf_count": 4,
       "disq_count": 0
     },
@@ -282,7 +282,7 @@
         "name": "Kimi Antonelli",
         "number": "12",
         "standings": {
-          "podiums": 0
+          "podiums": 1
         }
       },
       {
@@ -290,7 +290,7 @@
         "name": "George Russell",
         "number": "63",
         "standings": {
-          "podiums": 0
+          "podiums": 1
         }
       }
     ]
@@ -307,10 +307,10 @@
     },
     "standings": {
       "position": "5",
-      "points": "114",
+      "points": "116",
       "wins": "0",
       "podiums": 0,
-      "dnf_count": 4,
+      "dnf_count": 5,
       "disq_count": 0
     },
     "drivers": [
@@ -344,7 +344,7 @@
     },
     "standings": {
       "position": "3",
-      "points": "440",
+      "points": "456",
       "wins": "4",
       "podiums": 15,
       "dnf_count": 6,

@@ -13,22 +13,22 @@
     "points": "7",
     "wins": "0",
     "podiums": 0,
-    "dnf_count": 21,
+    "dnf_count": 23,
     "disq_count": 0
   },
   "drivers": [
     {
-      "driver_id": "STR",
-      "name": "Lance Stroll",
-      "number": "18",
+      "driver_id": "ALO",
+      "name": "Fernando Alonso",
+      "number": "14",
       "standings": {
         "podiums": 0
       }
     },
     {
-      "driver_id": "ALO",
-      "name": "Fernando Alonso",
-      "number": "14",
+      "driver_id": "STR",
+      "name": "Lance Stroll",
+      "number": "18",
       "standings": {
         "podiums": 0
       }
@@ -159,6 +159,12 @@
       "round": "21",
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
+      "points": 0
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
       "points": 0
     }
   ]

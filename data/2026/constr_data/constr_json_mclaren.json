@@ -10,27 +10,27 @@
   },
   "standings": {
     "position": "4",
-    "points": "431",
+    "points": "456",
     "wins": "3",
-    "podiums": 10,
+    "podiums": 11,
     "dnf_count": 7,
     "disq_count": 0
   },
   "drivers": [
+    {
+      "driver_id": "PIA",
+      "name": "Oscar Piastri",
+      "number": "81",
+      "standings": {
+        "podiums": 2
+      }
+    },
     {
       "driver_id": "NOR",
       "name": "Lando Norris",
       "number": "1",
       "standings": {
         "podiums": 2
-      }
-    },
-    {
-      "driver_id": "PIA",
-      "name": "Oscar Piastri",
-      "number": "81",
-      "standings": {
-        "podiums": 1
       }
     }
   ],
@@ -160,6 +160,12 @@
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
       "points": 33
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 25
     }
   ]
 }

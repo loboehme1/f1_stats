@@ -10,7 +10,7 @@
   },
   "standings": {
     "position": "8",
-    "points": "28",
+    "points": "29",
     "wins": "0",
     "podiums": 0,
     "dnf_count": 6,
@@ -18,17 +18,17 @@
   },
   "drivers": [
     {
-      "driver_id": "HUL",
-      "name": "Nico Hülkenberg",
-      "number": "27",
+      "driver_id": "BOR",
+      "name": "Gabriel Bortoleto",
+      "number": "5",
       "standings": {
         "podiums": 0
       }
     },
     {
-      "driver_id": "BOR",
-      "name": "Gabriel Bortoleto",
-      "number": "5",
+      "driver_id": "HUL",
+      "name": "Nico Hülkenberg",
+      "number": "27",
       "standings": {
         "podiums": 0
       }
@@ -160,6 +160,12 @@
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
       "points": 0
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 1
     }
   ]
 }

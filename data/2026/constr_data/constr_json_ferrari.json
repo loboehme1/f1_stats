@@ -10,7 +10,7 @@
   },
   "standings": {
     "position": "2",
-    "points": "517",
+    "points": "531",
     "wins": "2",
     "podiums": 13,
     "dnf_count": 4,
@@ -160,6 +160,12 @@
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
       "points": 7
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 14
     }
   ]
 }

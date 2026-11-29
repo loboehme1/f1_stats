@@ -18,17 +18,17 @@
   },
   "drivers": [
     {
-      "driver_id": "GAS",
-      "name": "Pierre Gasly",
-      "number": "10",
+      "driver_id": "COL",
+      "name": "Franco Colapinto",
+      "number": "43",
       "standings": {
         "podiums": 0
       }
     },
     {
-      "driver_id": "COL",
-      "name": "Franco Colapinto",
-      "number": "43",
+      "driver_id": "GAS",
+      "name": "Pierre Gasly",
+      "number": "10",
       "standings": {
         "podiums": 0
       }
@@ -160,6 +160,12 @@
       "raceName": "Las Vegas Grand Prix",
       "date": "2026-11-22",
       "points": 18
+    },
+    {
+      "round": "22",
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "points": 0
     }
   ]
 }

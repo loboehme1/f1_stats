@@ -37,7 +37,7 @@
     },
     "standings": {
       "podiums": 0,
-      "dnf_count": 8,
+      "dnf_count": 9,
       "disq_count": 0
     }
   },
@@ -57,7 +57,7 @@
       "secondary": "#B6BABD"
     },
     "standings": {
-      "podiums": 16,
+      "podiums": 17,
       "dnf_count": 1,
       "disq_count": 0
     }
@@ -310,7 +310,7 @@
     },
     "standings": {
       "podiums": 0,
-      "dnf_count": 3,
+      "dnf_count": 4,
       "disq_count": 0
     }
   },
@@ -372,7 +372,7 @@
       "secondary": "#B6BABD"
     },
     "standings": {
-      "podiums": 3,
+      "podiums": 4,
       "dnf_count": 3,
       "disq_count": 0
     }
@@ -393,7 +393,7 @@
       "secondary": "#B6BABD"
     },
     "standings": {
-      "podiums": 8,
+      "podiums": 9,
       "dnf_count": 3,
       "disq_count": 0
     }
@@ -436,7 +436,7 @@
     },
     "standings": {
       "podiums": 0,
-      "dnf_count": 13,
+      "dnf_count": 14,
       "disq_count": 0
     }
   },
