@@ -253,7 +253,7 @@
         "name": "Lando Norris",
         "number": "1",
         "standings": {
-          "podiums": 2
+          "podiums": 1
         }
       }
     ]
@@ -356,7 +356,7 @@
         "name": "Max Verstappen",
         "number": "3",
         "standings": {
-          "podiums": 2
+          "podiums": 1
         }
       },
       {
@@ -364,7 +364,7 @@
         "name": "Isack Hadjar",
         "number": "6",
         "standings": {
-          "podiums": 1
+          "podiums": 0
         }
       }
     ]
