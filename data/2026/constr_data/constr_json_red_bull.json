@@ -9,10 +9,10 @@
     "primary": "#00008b"
   },
   "standings": {
-    "position": "3",
-    "points": "456",
-    "wins": "4",
-    "podiums": 15,
+    "position": "4",
+    "points": "485",
+    "wins": "5",
+    "podiums": 16,
     "dnf_count": 6,
     "disq_count": 0
   },
@@ -22,7 +22,7 @@
       "name": "Max Verstappen",
       "number": "3",
       "standings": {
-        "podiums": 1
+        "podiums": 2
       }
     },
     {
@@ -166,6 +166,12 @@
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
       "points": 16
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 29
     }
   ]
 }

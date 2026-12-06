@@ -12,15 +12,15 @@
     "progression": []
   },
   {
-    "constructor_id": "red_bull",
-    "name": "Red Bull",
-    "color": "#00008b",
-    "progression": []
-  },
-  {
     "constructor_id": "mclaren",
     "name": "McLaren",
     "color": "#FF8700",
+    "progression": []
+  },
+  {
+    "constructor_id": "red_bull",
+    "name": "Red Bull",
+    "color": "#00008b",
     "progression": []
   },
   {

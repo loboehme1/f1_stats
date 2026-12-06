@@ -357,6 +357,23 @@
     "sprint": true
   },
   {
+    "circuit_id": "yas_marina",
+    "round": "23",
+    "race_name": "Abu Dhabi Grand Prix",
+    "circuit_name": "Yas Marina Circuit",
+    "laps": "58",
+    "country": "UAE",
+    "city": "Abu Dhabi",
+    "date": "2026-12-06",
+    "time": "13:00:00Z",
+    "fastest_lap": {
+      "driver_id": "VER",
+      "rank": "1",
+      "time": "1:27.335"
+    },
+    "sprint": false
+  },
+  {
     "circuit_id": "zandvoort",
     "round": "12",
     "race_name": "Dutch Grand Prix",

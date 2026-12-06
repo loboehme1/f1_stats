@@ -10,9 +10,9 @@
   },
   "standings": {
     "position": "1",
-    "points": "709",
+    "points": "734",
     "wins": "13",
-    "podiums": 26,
+    "podiums": 27,
     "dnf_count": 4,
     "disq_count": 0
   },
@@ -22,7 +22,7 @@
       "name": "Kimi Antonelli",
       "number": "12",
       "standings": {
-        "podiums": 1
+        "podiums": 2
       }
     },
     {
@@ -166,6 +166,12 @@
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
       "points": 43
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 25
     }
   ]
 }

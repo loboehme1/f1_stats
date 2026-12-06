@@ -14,7 +14,7 @@
     "secondary": "#B6BABD"
   },
   "standings": {
-    "podiums": 17,
+    "podiums": 18,
     "dnf_count": 1,
     "disq_count": 0
   },
@@ -214,6 +214,15 @@
       "date": "2026-11-29",
       "points": 25,
       "endPos": 1,
+      "startPos": 2,
+      "status": "Finished"
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 15,
+      "endPos": 3,
       "startPos": 2,
       "status": "Finished"
     }

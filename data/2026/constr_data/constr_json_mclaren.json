@@ -9,10 +9,10 @@
     "primary": "#FF8700"
   },
   "standings": {
-    "position": "4",
-    "points": "456",
+    "position": "3",
+    "points": "486",
     "wins": "3",
-    "podiums": 11,
+    "podiums": 12,
     "dnf_count": 7,
     "disq_count": 0
   },
@@ -22,7 +22,7 @@
       "name": "Oscar Piastri",
       "number": "81",
       "standings": {
-        "podiums": 2
+        "podiums": 3
       }
     },
     {
@@ -166,6 +166,12 @@
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
       "points": 25
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 30
     }
   ]
 }

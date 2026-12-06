@@ -15,7 +15,7 @@
   },
   "standings": {
     "podiums": 0,
-    "dnf_count": 11,
+    "dnf_count": 12,
     "disq_count": 0
   },
   "results": [
@@ -216,6 +216,15 @@
       "endPos": 19,
       "startPos": 21,
       "status": "Finished"
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 0,
+      "endPos": 21,
+      "startPos": 21,
+      "status": "Retired"
     }
   ]
 }

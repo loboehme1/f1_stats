@@ -10,7 +10,7 @@
   },
   "standings": {
     "position": "6",
-    "points": "87",
+    "points": "89",
     "wins": "0",
     "podiums": 1,
     "dnf_count": 5,
@@ -18,17 +18,17 @@
   },
   "drivers": [
     {
-      "driver_id": "COL",
-      "name": "Franco Colapinto",
-      "number": "43",
+      "driver_id": "GAS",
+      "name": "Pierre Gasly",
+      "number": "10",
       "standings": {
         "podiums": 0
       }
     },
     {
-      "driver_id": "GAS",
-      "name": "Pierre Gasly",
-      "number": "10",
+      "driver_id": "COL",
+      "name": "Franco Colapinto",
+      "number": "43",
       "standings": {
         "podiums": 0
       }
@@ -166,6 +166,12 @@
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
       "points": 0
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 2
     }
   ]
 }

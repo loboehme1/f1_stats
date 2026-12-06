@@ -216,6 +216,15 @@
       "endPos": 20,
       "startPos": 19,
       "status": "Retired"
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 0,
+      "endPos": 16,
+      "startPos": 19,
+      "status": "Finished"
     }
   ]
 }

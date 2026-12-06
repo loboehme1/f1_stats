@@ -13,22 +13,22 @@
     "points": "29",
     "wins": "0",
     "podiums": 0,
-    "dnf_count": 6,
+    "dnf_count": 7,
     "disq_count": 0
   },
   "drivers": [
     {
-      "driver_id": "BOR",
-      "name": "Gabriel Bortoleto",
-      "number": "5",
+      "driver_id": "HUL",
+      "name": "Nico Hülkenberg",
+      "number": "27",
       "standings": {
         "podiums": 0
       }
     },
     {
-      "driver_id": "HUL",
-      "name": "Nico Hülkenberg",
-      "number": "27",
+      "driver_id": "BOR",
+      "name": "Gabriel Bortoleto",
+      "number": "5",
       "standings": {
         "podiums": 0
       }
@@ -166,6 +166,12 @@
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
       "points": 1
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "points": 0
     }
   ]
 }

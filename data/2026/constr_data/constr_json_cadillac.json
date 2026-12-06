@@ -13,7 +13,7 @@
     "points": "0",
     "wins": "0",
     "podiums": 0,
-    "dnf_count": 17,
+    "dnf_count": 18,
     "disq_count": 0
   },
   "drivers": [
@@ -165,6 +165,12 @@
       "round": "22",
       "raceName": "Qatar Grand Prix",
       "date": "2026-11-29",
+      "points": 0
+    },
+    {
+      "round": "23",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
       "points": 0
     }
   ]

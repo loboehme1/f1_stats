@@ -11,7 +11,7 @@
     },
     "standings": {
       "position": "6",
-      "points": "87",
+      "points": "89",
       "wins": "0",
       "podiums": 1,
       "dnf_count": 5,
@@ -19,17 +19,17 @@
     },
     "drivers": [
       {
-        "driver_id": "COL",
-        "name": "Franco Colapinto",
-        "number": "43",
+        "driver_id": "GAS",
+        "name": "Pierre Gasly",
+        "number": "10",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "GAS",
-        "name": "Pierre Gasly",
-        "number": "10",
+        "driver_id": "COL",
+        "name": "Franco Colapinto",
+        "number": "43",
         "standings": {
           "podiums": 0
         }
@@ -88,22 +88,22 @@
       "points": "29",
       "wins": "0",
       "podiums": 0,
-      "dnf_count": 6,
+      "dnf_count": 7,
       "disq_count": 0
     },
     "drivers": [
       {
-        "driver_id": "BOR",
-        "name": "Gabriel Bortoleto",
-        "number": "5",
+        "driver_id": "HUL",
+        "name": "Nico Hülkenberg",
+        "number": "27",
         "standings": {
           "podiums": 0
         }
       },
       {
-        "driver_id": "HUL",
-        "name": "Nico Hülkenberg",
-        "number": "27",
+        "driver_id": "BOR",
+        "name": "Gabriel Bortoleto",
+        "number": "5",
         "standings": {
           "podiums": 0
         }
@@ -125,7 +125,7 @@
       "points": "0",
       "wins": "0",
       "podiums": 0,
-      "dnf_count": 17,
+      "dnf_count": 18,
       "disq_count": 0
     },
     "drivers": [
@@ -159,7 +159,7 @@
     },
     "standings": {
       "position": "2",
-      "points": "531",
+      "points": "545",
       "wins": "2",
       "podiums": 13,
       "dnf_count": 4,
@@ -196,7 +196,7 @@
     },
     "standings": {
       "position": "7",
-      "points": "31",
+      "points": "32",
       "wins": "0",
       "podiums": 0,
       "dnf_count": 7,
@@ -232,10 +232,10 @@
       "primary": "#FF8700"
     },
     "standings": {
-      "position": "4",
-      "points": "456",
+      "position": "3",
+      "points": "486",
       "wins": "3",
-      "podiums": 11,
+      "podiums": 12,
       "dnf_count": 7,
       "disq_count": 0
     },
@@ -245,7 +245,7 @@
         "name": "Oscar Piastri",
         "number": "81",
         "standings": {
-          "podiums": 2
+          "podiums": 3
         }
       },
       {
@@ -270,9 +270,9 @@
     },
     "standings": {
       "position": "1",
-      "points": "709",
+      "points": "734",
       "wins": "13",
-      "podiums": 26,
+      "podiums": 27,
       "dnf_count": 4,
       "disq_count": 0
     },
@@ -282,7 +282,7 @@
         "name": "Kimi Antonelli",
         "number": "12",
         "standings": {
-          "podiums": 1
+          "podiums": 2
         }
       },
       {
@@ -310,7 +310,7 @@
       "points": "116",
       "wins": "0",
       "podiums": 0,
-      "dnf_count": 5,
+      "dnf_count": 6,
       "disq_count": 0
     },
     "drivers": [
@@ -343,10 +343,10 @@
       "primary": "#00008b"
     },
     "standings": {
-      "position": "3",
-      "points": "456",
-      "wins": "4",
-      "podiums": 15,
+      "position": "4",
+      "points": "485",
+      "wins": "5",
+      "podiums": 16,
       "dnf_count": 6,
       "disq_count": 0
     },
@@ -356,7 +356,7 @@
         "name": "Max Verstappen",
         "number": "3",
         "standings": {
-          "podiums": 1
+          "podiums": 2
         }
       },
       {
