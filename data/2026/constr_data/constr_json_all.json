@@ -232,8 +232,8 @@
       "primary": "#FF8700"
     },
     "standings": {
-      "position": "3",
-      "points": "486",
+      "position": "4",
+      "points": "484",
       "wins": "3",
       "podiums": 12,
       "dnf_count": 7,
@@ -270,7 +270,7 @@
     },
     "standings": {
       "position": "1",
-      "points": "734",
+      "points": "736",
       "wins": "13",
       "podiums": 27,
       "dnf_count": 4,
@@ -343,7 +343,7 @@
       "primary": "#00008b"
     },
     "standings": {
-      "position": "4",
+      "position": "3",
       "points": "485",
       "wins": "5",
       "podiums": 16,

@@ -10,7 +10,7 @@
   },
   "standings": {
     "position": "1",
-    "points": "734",
+    "points": "736",
     "wins": "13",
     "podiums": 27,
     "dnf_count": 4,
@@ -171,7 +171,7 @@
       "round": "23",
       "raceName": "Abu Dhabi Grand Prix",
       "date": "2026-12-06",
-      "points": 25
+      "points": 27
     }
   ]
 }

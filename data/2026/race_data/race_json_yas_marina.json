@@ -31,14 +31,14 @@
       "time": "1:28.226"
     },
     {
-      "driver_id": "NOR",
-      "rank": "4",
-      "time": "1:27.949"
-    },
-    {
       "driver_id": "RUS",
       "rank": "3",
       "time": "1:27.850"
+    },
+    {
+      "driver_id": "NOR",
+      "rank": "4",
+      "time": "1:27.949"
     },
     {
       "driver_id": "HAM",
@@ -194,29 +194,6 @@
     {
       "points": 12,
       "end_pos": "4",
-      "start_pos": "7",
-      "completed_laps": "58",
-      "status": "Finished",
-      "fastest_lap": {
-        "rank": "4",
-        "time": "1:27.949"
-      },
-      "driver": {
-        "driver_id": "NOR",
-        "name": "Lando Norris",
-        "number": "1",
-        "dob": "1999-11-13",
-        "nationality": "British"
-      },
-      "constr": {
-        "constr_id": "mclaren",
-        "name": "McLaren",
-        "nationality": "British"
-      }
-    },
-    {
-      "points": 10,
-      "end_pos": "5",
       "start_pos": "3",
       "completed_laps": "58",
       "status": "Finished",
@@ -235,6 +212,29 @@
         "constr_id": "mercedes",
         "name": "Mercedes",
         "nationality": "German"
+      }
+    },
+    {
+      "points": 10,
+      "end_pos": "5",
+      "start_pos": "7",
+      "completed_laps": "58",
+      "status": "Finished",
+      "fastest_lap": {
+        "rank": "4",
+        "time": "1:27.949"
+      },
+      "driver": {
+        "driver_id": "NOR",
+        "name": "Lando Norris",
+        "number": "1",
+        "dob": "1999-11-13",
+        "nationality": "British"
+      },
+      "constr": {
+        "constr_id": "mclaren",
+        "name": "McLaren",
+        "nationality": "British"
       }
     },
     {

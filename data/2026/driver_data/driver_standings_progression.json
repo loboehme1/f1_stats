@@ -264,94 +264,6 @@
     ]
   },
   {
-    "driver_id": "NOR",
-    "code": "NOR",
-    "name": "Lando Norris",
-    "color": "#FF8700",
-    "progression": [
-      {
-        "round": 1,
-        "points": "10",
-        "position": "5"
-      },
-      {
-        "round": 2,
-        "points": "15",
-        "position": "6"
-      },
-      {
-        "round": 3,
-        "points": "25",
-        "position": "5"
-      },
-      {
-        "round": 4,
-        "points": "51",
-        "position": "4"
-      },
-      {
-        "round": 5,
-        "points": "58",
-        "position": "5"
-      },
-      {
-        "round": 6,
-        "points": "58",
-        "position": "6"
-      },
-      {
-        "round": 7,
-        "points": "73",
-        "position": "5"
-      },
-      {
-        "round": 8,
-        "points": "79",
-        "position": "5"
-      },
-      {
-        "round": 9,
-        "points": "97",
-        "position": "5"
-      },
-      {
-        "round": 11,
-        "points": "128",
-        "position": "5"
-      },
-      {
-        "round": 12,
-        "points": "159",
-        "position": "4"
-      },
-      {
-        "round": 13,
-        "points": "171",
-        "position": "4"
-      },
-      {
-        "round": 14,
-        "points": "186",
-        "position": "4"
-      },
-      {
-        "round": 15,
-        "points": "186",
-        "position": "4"
-      },
-      {
-        "round": 16,
-        "points": "188",
-        "position": "5"
-      },
-      {
-        "round": 17,
-        "points": "201",
-        "position": "6"
-      }
-    ]
-  },
-  {
     "driver_id": "RUS",
     "code": "RUS",
     "name": "George Russell",
@@ -436,6 +348,94 @@
         "round": 17,
         "points": "238",
         "position": "2"
+      }
+    ]
+  },
+  {
+    "driver_id": "NOR",
+    "code": "NOR",
+    "name": "Lando Norris",
+    "color": "#FF8700",
+    "progression": [
+      {
+        "round": 1,
+        "points": "10",
+        "position": "5"
+      },
+      {
+        "round": 2,
+        "points": "15",
+        "position": "6"
+      },
+      {
+        "round": 3,
+        "points": "25",
+        "position": "5"
+      },
+      {
+        "round": 4,
+        "points": "51",
+        "position": "4"
+      },
+      {
+        "round": 5,
+        "points": "58",
+        "position": "5"
+      },
+      {
+        "round": 6,
+        "points": "58",
+        "position": "6"
+      },
+      {
+        "round": 7,
+        "points": "73",
+        "position": "5"
+      },
+      {
+        "round": 8,
+        "points": "79",
+        "position": "5"
+      },
+      {
+        "round": 9,
+        "points": "97",
+        "position": "5"
+      },
+      {
+        "round": 11,
+        "points": "128",
+        "position": "5"
+      },
+      {
+        "round": 12,
+        "points": "159",
+        "position": "4"
+      },
+      {
+        "round": 13,
+        "points": "171",
+        "position": "4"
+      },
+      {
+        "round": 14,
+        "points": "186",
+        "position": "4"
+      },
+      {
+        "round": 15,
+        "points": "186",
+        "position": "4"
+      },
+      {
+        "round": 16,
+        "points": "188",
+        "position": "5"
+      },
+      {
+        "round": 17,
+        "points": "201",
+        "position": "6"
       }
     ]
   },
